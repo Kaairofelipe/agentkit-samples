@@ -6,8 +6,8 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "agentkit-sdk-python==0.4.3",
-    "google-adk==1.21.0",
-    "mem0ai==0.1.118",
+    "google-adk==1.28.1",
+    "mem0ai==2.0.0b2",
     "veadk-python[extensions]==0.5.20",
     "veadk-python==0.5.20",
 ]
