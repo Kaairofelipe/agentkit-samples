@@ -8,10 +8,10 @@ dependencies = [
     # Core dependencies for all examples
     "veadk-python[extensions]==0.2.29",
     "agentkit-sdk-python==0.1.15",
-    "google-adk==1.18.0",
+    "google-adk==1.28.1",
 
     # Additional dependencies for compatibility
-    "urllib3<2.0.0",
+    "urllib3<3.0.0",
     "volcengine-python-sdk>=4.0.31",
 ]
 
