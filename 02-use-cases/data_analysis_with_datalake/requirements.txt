@@ -5,5 +5,5 @@ python-dotenv==1.2.1
 lancedb==0.25.3
 agentkit-sdk-python==0.1.15
 volcengine-python-sdk[ark]==4.0.33
-pyarrow==21.0.0
+pyarrow==25.0.1
 duckdb==1.4.3
